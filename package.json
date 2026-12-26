@@ -16,7 +16,7 @@
     "@astrojs/vercel": "^11.0.22",
     "astro": "^7.4.12",
     "fuse.js": "^7.0.0",
-    "lucide-svelte": "^0.466.0",
+    "lucide-svelte": "^1.0.1",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
